@@ -1,4 +1,4 @@
-# CompetitivePie Official Website (`competitivepie.github.io`)
+# CompetitivePie
 
 Official web hub, app landing pages, and free study & puzzle guides for Android apps published by **CompetitivePie**.
 
