@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="p:domain_verify" content="ab5a0883469794921d9c96dd2fc097f7"/>
+  <!-- PINTEREST DOMAIN VERIFICATION: Replace the comment below with your <meta name="p:domain_verify" content="..."/> tag from Pinterest Business Settings -->
   <title>CompetitivePie Apps | Aptitude Quiz &amp; LetterBurst Crossword Game</title>
   <meta name="description" content="Android apps by CompetitivePie: Aptitude and Reasoning Quiz (English &amp; Hindi exam prep) and LetterBurst: Crossword Puzzle (offline word board game)." />
   <link rel="canonical" href="https://competitivepie.github.io/" />
@@ -11,12 +11,16 @@
   <meta property="og:title" content="CompetitivePie Apps | Aptitude Prep &amp; Offline Word Games" />
   <meta property="og:description" content="Practice quantitative aptitude &amp; reasoning in English and Hindi, or challenge the computer in LetterBurst offline crossword word game." />
   <meta property="og:url" content="https://competitivepie.github.io/" />
+  <meta property="og:image" content="https://competitivepie.github.io/assets/competitivepie-logo.png" />
+  <link rel="icon" href="./favicon.ico" type="image/x-icon" />
+  <link rel="icon" type="image/png" href="./assets/competitivepie-logo.png" />
+  <link rel="apple-touch-icon" href="./assets/competitivepie-logo.png" />
   <link rel="stylesheet" href="./assets/styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-inner">
-      <a class="brand" href="./"><span class="brand-dot"></span>CompetitivePie</a>
+      <a class="brand" href="./"><img class="brand-logo" src="./assets/competitivepie-logo.png" alt="CompetitivePie logo" /><span>CompetitivePie</span></a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="./" class="active">Apps</a>
         <a href="./aptitude/">Aptitude Quiz</a>
@@ -37,8 +41,13 @@
 
     <section class="grid-2" aria-label="Our Android Apps">
       <article class="card">
-        <span class="badge badge-teal">Exam &amp; Placement Prep • English &amp; Hindi</span>
-        <h2>Aptitude and Reasoning Quiz</h2>
+        <div class="app-title-row">
+          <img class="app-icon" src="./assets/aptitude-icon.png" alt="Aptitude and Reasoning Quiz app icon" />
+          <div>
+            <span class="badge badge-teal" style="margin-bottom:4px;">Exam &amp; Placement Prep • English &amp; Hindi</span>
+            <h2 style="margin:0;">Aptitude and Reasoning Quiz</h2>
+          </div>
+        </div>
         <p>
           Prepare for competitive exams, campus placements, and interviews with focused quantitative aptitude and logical reasoning practice.
         </p>
@@ -55,8 +64,13 @@
       </article>
 
       <article class="card">
-        <span class="badge badge-warm">Offline Word Game • No Wi-Fi Needed</span>
-        <h2>LetterBurst: Crossword Puzzle</h2>
+        <div class="app-title-row">
+          <img class="app-icon" src="./assets/letterburst-icon.png" alt="LetterBurst Crossword Puzzle app icon" />
+          <div>
+            <span class="badge badge-warm" style="margin-bottom:4px;">Offline Word Game • No Wi-Fi Needed</span>
+            <h2 style="margin:0;">LetterBurst: Crossword Puzzle</h2>
+          </div>
+        </div>
         <p>
           Build connected words across 5×5, 7×7, and 9×9 boards and outscore the computer in a strategic solo crossword game.
         </p>
@@ -102,7 +116,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 CompetitivePie. Built for learners &amp; puzzle players.</span>
+      <span class="footer-brand"><img src="./assets/competitivepie-logo.png" alt="CompetitivePie" />&copy; 2026 CompetitivePie. Built for learners &amp; puzzle players.</span>
       <div class="btn-row">
         <a href="./aptitude/">Aptitude Quiz</a>
         <a href="./letterburst/">LetterBurst</a>
