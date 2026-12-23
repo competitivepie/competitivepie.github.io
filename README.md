@@ -3,7 +3,6 @@
 Official web hub, app landing pages, and free study & puzzle guides for Android apps published by **CompetitivePie**.
 
 - **Website:** https://competitivepie.github.io/
-- **Website:** https://sites.google.com/view/competitivepie/
 - **Pinterest:** https://in.pinterest.com/CompetitivePie/
 
 ---
